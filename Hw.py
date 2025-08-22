@@ -1,0 +1,10 @@
+user_name=input ("enter your name\n")
+password=input ("enter your password\n")
+user_name=user_name.lower()
+user_name=user_name.replace(" ","_")
+x=len(password)
+print(x>=8)
+print(user_name== "admin")
+print(password=="1234")
+print(user_name=="admin" and password=="1234")
+
